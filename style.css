@@ -1,0 +1,80 @@
+*{
+	margin:0;
+	box-sizing:border-box;
+}
+.navbar{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	padding:15px 30px;
+	background:yellow;
+}
+.logo{
+	font-size:28px;
+	font-family:cursive;
+	margin:2px;
+	text-shadow:black 2px 4px 7px;
+	color:red;
+}
+.nav-menu a{
+	text-decoration:none;
+	margin:20px;
+	font-size:20px;
+	font-family:cursive;
+	color:green;
+	text-align:center;
+}
+.nav-menu a:hover{
+	color:red;
+}
+.hero{
+    display:flex;
+    justify-content:space-between;
+	background:lightyellow;
+}
+.welcome{
+	text-align:center;
+	padding:15px;
+	font-size:15px;
+	font-family:cursive;
+	background:lightyellow;
+}
+.hero-txt{
+    width:50%;
+    font-size:18px;
+	text-align:center;
+	padding:20px;
+	font-family:cursive;
+}
+
+.hero-img{
+    width:30%;
+     padding:15px;
+}
+
+.hero-img img{
+    width:500px;
+	height:auto;
+}
+.footer{
+	 background:#222;
+    color:white;
+    padding:40px;
+}
+.footer-container{
+	font-size:18px;
+	font-family:cursive;
+	text-align:center;
+}
+.footer-box{
+	font-size:18px;
+	font-family:cursive;
+	padding:20px;
+	text-align:center;
+}
+.aboutus{
+	padding:15px;
+	font-size:20px;
+	background:lightyellow;
+}
+
